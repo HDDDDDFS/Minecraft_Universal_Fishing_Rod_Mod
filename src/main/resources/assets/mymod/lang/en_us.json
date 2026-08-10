@@ -1,0 +1,14 @@
+{
+  "itemGroup.mymod": "Example Mod Tab",
+  "block.mymod.example_block": "Example Block",
+  "item.mymod.example_item": "Example Item",
+  "item.mymod.special_fishing_rod": "Universal Fishing Rod",
+
+  "mymod.configuration.title": "My Mod Configs",
+  "mymod.configuration.section.mymod.common.toml": "My Mod Configs",
+  "mymod.configuration.section.mymod.common.toml.title": "My Mod Configs",
+  "mymod.configuration.items": "Item List",
+  "mymod.configuration.logDirtBlock": "Log Dirt Block",
+  "mymod.configuration.magicNumberIntroduction": "Magic Number Text",
+  "mymod.configuration.magicNumber": "Magic Number"
+}

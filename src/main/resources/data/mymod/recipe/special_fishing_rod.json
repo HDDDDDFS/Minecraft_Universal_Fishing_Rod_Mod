@@ -1,0 +1,16 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "equipment",
+  "key": {
+    "D": "minecraft:diamond",
+    "S": "minecraft:string"
+  },
+  "pattern": [
+    "  D",
+    " DS",
+    "D S"
+  ],
+  "result": {
+    "id": "mymod:special_fishing_rod"
+  }
+}
